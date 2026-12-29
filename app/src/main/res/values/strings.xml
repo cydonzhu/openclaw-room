@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenClaw Room</string>
+    <string name="notification_listener_label">OpenClaw Room 通知与音乐卡片</string>
+    <string name="device_admin_description">可选：将 OpenClaw Room 设为设备所有者以启用完整 Kiosk 锁定模式。</string>
+
+    <!-- Modes & Navigation -->
+    <string name="mode_standby">待机</string>
+    <string name="mode_conversation">对话</string>
+    <string name="mode_settings">设置</string>
+    <string name="action_connect">连接</string>
+    <string name="action_disconnect">断开</string>
+    <string name="action_send">发送</string>
+    <string name="action_stop">停止</string>
+    <string name="action_retry">重试</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_copy">复制</string>
+    <string name="action_clear">清除</string>
+    <string name="action_close">关闭</string>
+    <string name="action_back">返回</string>
+
+    <!-- Connection status -->
+    <string name="status_disconnected">未连接</string>
+    <string name="status_connecting">正在连接…</string>
+    <string name="status_waiting_challenge">等待握手挑战…</string>
+    <string name="status_authenticating">正在认证…</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_pairing_required">等待配对批准</string>
+    <string name="status_reconnecting">重连中（第 %1$d 次）</string>
+    <string name="status_auth_failed">认证失败</string>
+
+    <!-- Standby -->
+    <string name="standby_tap_to_talk">点击进入对话</string>
+    <string name="standby_last_reply">最近回复</string>
+    <string name="standby_no_reply">尚未收到对话内容，点击开始交流。</string>
+    <string name="standby_dim_on">夜间微亮</string>
+    <string name="standby_dim_off">正常亮度</string>
+    <string name="standby_now_playing">正在播放</string>
+    <string name="standby_notifications">通知</string>
+    <string name="standby_quick_actions">快捷指令</string>
+
+    <!-- Conversation -->
+    <string name="chat_input_hint">输入消息，或点击左侧麦克风说话…</string>
+    <string name="chat_empty_title">OpenClaw Room 已就绪</string>
+    <string name="chat_empty_subtitle">在下方输入消息或使用语音开始对话。</string>
+    <string name="chat_sessions">会话</string>
+    <string name="chat_new_session">新建会话</string>
+    <string name="chat_copied">已复制</string>
+    <string name="chat_streaming">正在回复…</string>
+    <string name="chat_interrupted">已中断</string>
+    <string name="chat_error_prefix">错误：%1$s</string>
+
+    <!-- Pairing -->
+    <string name="pairing_banner_title">设备需要 Gateway 配对审批</string>
+    <string name="pairing_banner_waiting">正在保持连接等待管理员批准…</string>
+    <string name="pairing_request_id">请求 ID：%1$s</string>
+    <string name="pairing_command_hint">请在 Gateway 主机执行：%1$s</string>
+
+    <!-- Voice -->
+    <string name="voice_listening">正在聆听…</string>
+    <string name="voice_stt_unavailable">当前设备未安装系统语音识别服务（如无 GMS 的华为机型），请使用系统输入法语音或文字输入。</string>
+    <string name="voice_permission_needed">需要麦克风权限才能使用语音输入</string>
+    <string name="voice_tts_unavailable">系统语音播报（TTS）不可用，请检查系统文字转语音引擎设置。</string>
+    <string name="voice_tts_auto">自动朗读</string>
+
+    <!-- Settings -->
+    <string name="settings_title">OpenClaw Room 设置</string>
+    <string name="settings_section_gateway">Gateway 连接</string>
+    <string name="settings_section_room">房间背景与显示</string>
+    <string name="settings_section_voice">语音交互</string>
+    <string name="settings_section_widgets">小组件与通知</string>
+    <string name="settings_section_kiosk">Kiosk 与安全</string>
+    <string name="settings_gateway_url">Gateway WSS 地址</string>
+    <string name="settings_gateway_token">Gateway Token（首次配对/重连引导）</string>
+    <string name="settings_gateway_token_helper">已保存 Device Token 时可留空直接重连。</string>
+    <string name="settings_session_key">默认 Session Key</string>
+    <string name="settings_device_id">设备 ID</string>
+    <string name="settings_device_token_saved">已保存受信任的 Device Token</string>
+    <string name="settings_device_token_missing">尚未保存 Device Token</string>
+    <string name="settings_clear_token">清除已保存凭证</string>
+    <string name="settings_clear_token_confirm">清除后下次连接需要重新填写 Gateway Token 并在主机批准或重认证。确定清除吗？</string>
+    <string name="settings_keep_screen_on">保持屏幕常亮</string>
+    <string name="settings_immersive_kiosk">全屏沉浸（隐藏状态栏与导航栏）</string>
+    <string name="settings_idle_standby">空闲自动回到待机屏</string>
+    <string name="settings_night_dim">夜间微亮模式</string>
+    <string name="settings_room_bg">房间背景</string>
+    <string name="settings_room_bg_default">恢复默认渐变</string>
+    <string name="settings_room_bg_image">选择图片</string>
+    <string name="settings_room_bg_video">选择视频</string>
+    <string name="settings_tts_enabled">回复自动语音朗读（TTS）</string>
+    <string name="settings_tts_rate">朗读语速：%1$.1fx</string>
+    <string name="settings_show_media_card">显示音乐播放卡片</string>
+    <string name="settings_show_notifications">待机屏显示手机通知</string>
+    <string name="settings_show_quick_actions">显示快捷指令卡片</string>
+    <string name="settings_notif_access_btn">前往开启「通知使用权」</string>
+    <string name="settings_notif_access_granted">通知使用权：已授权</string>
+    <string name="settings_notif_access_missing">通知使用权：未授权（音乐与通知卡片需要此权限）</string>
+    <string name="settings_custom_widget_title">自定义小组件（HTTPS 或 HTML）</string>
+    <string name="settings_pin_title">设置页 PIN 锁</string>
+    <string name="settings_pin_enabled">已启用 PIN 保护</string>
+    <string name="settings_pin_disabled">未设置 PIN</string>
+    <string name="settings_pin_set">设置 / 修改 PIN</string>
+    <string name="settings_pin_clear">清除 PIN</string>
+    <string name="settings_pin_prompt">输入 4–6 位 PIN 以进入设置</string>
+    <string name="settings_pin_wrong">PIN 不正确</string>
+    <string name="settings_open_android">打开系统设置（Wi-Fi / 电池优化等）</string>
+    <string name="settings_kiosk_owner_active">Device Owner：已激活</string>
+    <string name="settings_kiosk_owner_inactive">Device Owner：未激活（可选，通过 ADB 设置）</string>
+</resources>
